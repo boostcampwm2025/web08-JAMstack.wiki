@@ -1,3 +1,71 @@
+## 개발 문서
+
+<details open>
+<summary> <strong> 👷🏻 기술적 도전 </strong> </summary>
+<div markdown="1">
+
+<!-- 여기에 기술적 도전 링크를 넣어주세요 -->
+
+[🏗️ 실시간 협업 시스템 아키텍처 및 로직 가이드](https://github.com/boostcampwm2025/web08-JAMstack/discussions/45) <br>
+[🔌 소켓 이벤트 흐름 정리 (v2)](https://github.com/boostcampwm2025/web08-JAMstack/discussions/61) <br>
+[만료된 방 삭제 스케줄러 설계](https://github.com/boostcampwm2025/web08-JAMstack/discussions/77) <br>
+[사용자 입장시 닉네임 기반 pt 생성 설계 초안](https://github.com/boostcampwm2025/web08-JAMstack/discussions/83) <br>
+
+</div>
+</details>
+
+<details open>
+<summary> <strong> 📖 위키와 학습정리 </strong> </summary>
+<div markdown="1">
+
+<!-- 여기에 위키, 학습정리 링크를 넣어주세요 -->
+
+<strong> ✏️ 에디터 </strong> <br>
+[코드 에디터 비교 분석](https://github.com/boostcampwm2025/web08-JAMstack/discussions/48) <br>
+[React Window Tiling Manager 라이브러리 비교](https://github.com/boostcampwm2025/web08-JAMstack/discussions/43) <br>
+
+<strong> 📠 실시간 협업, 통신 </strong> <br>
+[Architecture - Web Socket & Socket](https://github.com/boostcampwm2025/web08-JAMstack/discussions/41) <br>
+[Yjs Document 구조와 파일 시스템 모델](https://github.com/boostcampwm2025/web08-JAMstack/discussions/63) <br>
+
+<strong> 🏗️ 인프라와 CI/CD </strong> <br>
+[NCP 수동 배포 통합 가이드 (프로토타입버전)](https://github.com/boostcampwm2025/web08-JAMstack/discussions/55) <br>
+[Monorepo + pnpm 워크스페이스 학습 정리](https://github.com/boostcampwm2025/web08-JAMstack/discussions/38) <br>
+
+<strong> ⌛ 캐시, 최적화 </strong> <br>
+
+<strong> 🚧 트러블슈팅 </strong> <br>
+[트러블슈팅: Vite 환경에서의 CommonJS vs ESM 충돌](https://github.com/boostcampwm2025/web08-JAMstack/discussions/39) <br>
+
+</div>
+</details>
+
+<details open>
+<summary> <strong> 📘 문서 및 아이디어 </strong> </summary>
+<div markdown="1">
+
+<strong> 📋 명세서 & 가이드 </strong> <br>
+[📘 공통 API 및 데이터 명세서](https://github.com/boostcampwm2025/web08-JAMstack/discussions/44) <br>
+[Quick Start 기능 명세 및 설계 초안](https://github.com/boostcampwm2025/web08-JAMstack/discussions/70) <br>
+[로컬에서 배포서버의 redis를 편하게 보는 방법](https://github.com/boostcampwm2025/web08-JAMstack/discussions/53) <br>
+
+<strong> 💡 아이디어 </strong> <br>
+[메인페이지 Layout Variations](https://github.com/boostcampwm2025/web08-JAMstack/discussions/78) <br>
+[PT ID 보안 아이디어 (JWT)](https://github.com/boostcampwm2025/web08-JAMstack/discussions/90) <br>
+
+</div>
+</details>
+
+<details open>
+<summary> <strong> 📢 버전 공지 </strong> </summary>
+<div markdown="1">
+
+[prototype](https://github.com/boostcampwm2025/web08-JAMstack/discussions/60) <br>
+[v0.2.0](https://github.com/boostcampwm2025/web08-JAMstack/discussions/89) <br>
+
+</div>
+</details>
+
 ## 팀 문화
 
 [[🧸 팀원 소개|Home]] <br>
@@ -54,6 +122,9 @@
 [[15일차(1/7)|15일차 회의록 (1월 7일)]] <br>
 [[16일차(1/8)|16일차 회의록 (1월 8일)]] <br>
 [[17일차(1/9)|17일차 회의록 (1월 9일)]] <br>
+
+<strong> 4️⃣ 4주차 </strong> <br>
+[[18일차(1/12)|18일차 회의록 (1월 12일)]] <br>
 
 </div>
 </details>
