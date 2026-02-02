@@ -8,11 +8,13 @@
 
 [🏗️ 실시간 협업 시스템 아키텍처 및 로직 가이드](https://github.com/boostcampwm2025/web08-JAMstack/discussions/45) <br>
 [🔌 소켓 이벤트 흐름 정리 (v2)](https://github.com/boostcampwm2025/web08-JAMstack/discussions/61) <br>
+[🔐 WebSocket 인증 구조 리팩토링 회고 (Cookie, Proxy, CORS)](https://github.com/boostcampwm2025/web08-JAMstack/discussions/215) <br>
 [서버 재시작 시 파일 복구 전략 (Redis + DB)](https://github.com/boostcampwm2025/web08-JAMstack/discussions/116) <br>
 [멀티 파일 구조 리팩토링 초안 (Y.Map 기반 개편)](https://github.com/boostcampwm2025/web08-JAMstack/discussions/106) <br>
 [만료된 방 삭제 스케줄러 설계](https://github.com/boostcampwm2025/web08-JAMstack/discussions/77) <br>
 [용량 제한 설계 및 역할 분담](https://github.com/boostcampwm2025/web08-JAMstack/discussions/122) <br>
 [Redis Streams를 활용한 업데이트 동기화 구현](https://github.com/boostcampwm2025/web08-JAMstack/discussions/138) <br>
+[코드 실행 기능 구현 현황 및 계획 (Piston)](https://github.com/boostcampwm2025/web08-JAMstack/discussions/208) <br>
 
 </div>
 </details>
@@ -24,18 +26,18 @@
 <!-- 여기에 기능 설계 및 명세 링크를 넣어주세요 -->
 
 <strong> 🎯 핵심 기능 설계 </strong> <br>
+[코드 실행 기능 동작 흐름](https://github.com/boostcampwm2025/web08-JAMstack/discussions/254) <br>
+[채팅 및 시스템 메시지 구현 상세](https://github.com/boostcampwm2025/web08-JAMstack/discussions/257) <br>
+[채팅 마크다운 렌더링 구현 상세](https://github.com/boostcampwm2025/web08-JAMstack/discussions/260) <br>
+[파일 언급(@) 기능 구현 상세](https://github.com/boostcampwm2025/web08-JAMstack/discussions/261) <br>
 [호스트 권한 탈취 설계서](https://github.com/boostcampwm2025/web08-JAMstack/discussions/175) <br>
-[호스트 권한 탈취 테스트 시나리오](https://github.com/boostcampwm2025/web08-JAMstack/discussions/179) <br>
 [호스트 자동 양도 설계서](https://github.com/boostcampwm2025/web08-JAMstack/discussions/158) <br>
 [방 폭파 기능 설계서](https://github.com/boostcampwm2025/web08-JAMstack/discussions/157) <br>
-[방 나가기 기능 의존성 작업 제안](https://github.com/boostcampwm2025/web08-JAMstack/discussions/155) <br>
 [멀티 커서(Awareness) 구현 현황 및 계획](https://github.com/boostcampwm2025/web08-JAMstack/discussions/152) <br>
-[Quick Start 기능 명세 및 설계 초안](https://github.com/boostcampwm2025/web08-JAMstack/discussions/70) <br>
 
 <strong> 📘 API 및 데이터 명세 </strong> <br>
 [📘 공통 API 및 데이터 명세서](https://github.com/boostcampwm2025/web08-JAMstack/discussions/44) <br>
-[타입 변경 공지: CollabSocket 및 JoinRoomPayload 타입 확장](https://github.com/boostcampwm2025/web08-JAMstack/discussions/82) <br>
-[사용자 입장시 닉네임 기반 pt 생성 설계 초안](https://github.com/boostcampwm2025/web08-JAMstack/discussions/83) <br>
+[상수 중앙화 이후의 작업 가이드](https://github.com/boostcampwm2025/web08-JAMstack/discussions/202) <br>
 
 </div>
 </details>
@@ -64,8 +66,11 @@
 
 <strong> 🏛️ 아키텍처 </strong> <br>
 [Gateway와 Service 간의 결합도를 낮추고 SOLID 원칙을 적용하는 방법](https://github.com/boostcampwm2025/web08-JAMstack/discussions/111) <br>
+[기본 Mermaid Diagram 모음](https://github.com/boostcampwm2025/web08-JAMstack/discussions/234) <br>
 
 <strong> 🚧 트러블슈팅 </strong> <br>
+[Turborepo Internal Packages 트러블슈팅: JIT vs Compiled](https://github.com/boostcampwm2025/web08-JAMstack/discussions/210) <br>
+[emitJoinRoom 중복 호출 문제 원인 파악 및 해결방안](https://github.com/boostcampwm2025/web08-JAMstack/discussions/218) <br>
 [Y-CodeMirror 구조 및 IME 문제 해결을 위한 아이디어](https://github.com/boostcampwm2025/web08-JAMstack/discussions/136) <br>
 [한글 IME 입력 오류 해결 (자모 분리 및 씹힘 방지)](https://github.com/boostcampwm2025/web08-JAMstack/discussions/113) <br>
 [트러블슈팅: Vite 환경에서의 CommonJS vs ESM 충돌](https://github.com/boostcampwm2025/web08-JAMstack/discussions/39) <br>
@@ -77,8 +82,9 @@
 <summary> <strong> 💡 아이디어 및 제안 </strong> </summary>
 <div markdown="1">
 
+[사이드바 UI 구조 개선 및 VS Code 스타일 적용](https://github.com/boostcampwm2025/web08-JAMstack/discussions/211) <br>
+[헤더 버튼 재배치 제안](https://github.com/boostcampwm2025/web08-JAMstack/discussions/220) <br>
 [메인페이지 Layout Variations](https://github.com/boostcampwm2025/web08-JAMstack/discussions/78) <br>
-[PT ID 보안 아이디어 (JWT)](https://github.com/boostcampwm2025/web08-JAMstack/discussions/90) <br>
 
 </div>
 </details>
@@ -87,6 +93,7 @@
 <summary> <strong> 📢 버전 공지 </strong> </summary>
 <div markdown="1">
 
+[v1.0.0](https://github.com/boostcampwm2025/web08-JAMstack/discussions/253) <br>
 [v0.4.0](https://github.com/boostcampwm2025/web08-JAMstack/discussions/182) <br>
 [v0.3.0](https://github.com/boostcampwm2025/web08-JAMstack/discussions/135) <br>
 [v0.2.0](https://github.com/boostcampwm2025/web08-JAMstack/discussions/89) <br>
@@ -115,6 +122,7 @@
 [[3️⃣ 3주차 발표|3️⃣ 3주차 발표]] <br>
 [[4️⃣ 4주차 발표|4️⃣ 4주차 발표]] <br>
 [[5️⃣ 5주차 발표|5️⃣ 5주차 발표]] <br>
+[[6️⃣ 6주차 발표|6️⃣ 6주차 발표]] <br>
 
 <!-- [[🍀 최종 발표|🍀 최종 발표]] <br> -->
 
@@ -171,6 +179,10 @@
 [[29일차(1/27)|29일차 회의록 (1월 27일)]] <br>
 [[30일차(1/28)|30일차 회의록 (1월 28일)]] <br>
 [[31일차(1/29)|31일차 회의록 (1월 29일)]] <br>
+[[32일차(1/30)|32일차 회의록 (1월 30일)]] <br>
+
+<strong> 7️⃣ 7주차 </strong> <br>
+[[33일차(2/2)|33일차 회의록 (2월 2일)]] <br>
 
 </div>
 </details>
@@ -184,6 +196,7 @@
 [[3️⃣ 3주차 회고|3️⃣ 3주차 회고]] <br>
 [[4️⃣ 4주차 회고|4️⃣ 4주차 회고]] <br>
 [[5️⃣ 5주차 회고|5️⃣ 5주차 회고]] <br>
+[[6️⃣ 6주차 회고|6️⃣ 6주차 회고]] <br>
 
 <!-- [[🍀 프로젝트 회고|🍀 프로젝트 회고]] <br> -->
 
