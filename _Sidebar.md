@@ -29,6 +29,7 @@
 [코드 실행 기능 동작 흐름](https://github.com/boostcampwm2025/web08-JAMstack/discussions/254) <br>
 [채팅 및 시스템 메시지 구현 상세](https://github.com/boostcampwm2025/web08-JAMstack/discussions/257) <br>
 [채팅 마크다운 렌더링 구현 상세](https://github.com/boostcampwm2025/web08-JAMstack/discussions/260) <br>
+[채팅 박스 드래그 및 리사이즈 구현](https://github.com/boostcampwm2025/web08-JAMstack/discussions/319) <br>
 [파일 언급(@) 기능 구현 상세](https://github.com/boostcampwm2025/web08-JAMstack/discussions/261) <br>
 [호스트 권한 탈취 설계서](https://github.com/boostcampwm2025/web08-JAMstack/discussions/175) <br>
 [호스트 자동 양도 설계서](https://github.com/boostcampwm2025/web08-JAMstack/discussions/158) <br>
@@ -38,6 +39,7 @@
 <strong> 📘 API 및 데이터 명세 </strong> <br>
 [📘 공통 API 및 데이터 명세서](https://github.com/boostcampwm2025/web08-JAMstack/discussions/44) <br>
 [상수 중앙화 이후의 작업 가이드](https://github.com/boostcampwm2025/web08-JAMstack/discussions/202) <br>
+[Y.Doc 구조 정리](https://github.com/boostcampwm2025/web08-JAMstack/discussions/318) <br>
 
 </div>
 </details>
@@ -85,6 +87,7 @@
 [사이드바 UI 구조 개선 및 VS Code 스타일 적용](https://github.com/boostcampwm2025/web08-JAMstack/discussions/211) <br>
 [헤더 버튼 재배치 제안](https://github.com/boostcampwm2025/web08-JAMstack/discussions/220) <br>
 [메인페이지 Layout Variations](https://github.com/boostcampwm2025/web08-JAMstack/discussions/78) <br>
+[CodeMirror 드래그 하이라이트](https://github.com/boostcampwm2025/web08-JAMstack/discussions/321) <br>
 
 </div>
 </details>
