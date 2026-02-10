@@ -143,6 +143,8 @@
 <summary> <strong> 📢 버전 공지 </strong> </summary>
 <div markdown="1">
 
+[v1.2.1](https://github.com/boostcampwm2025/web08-JAMstack/discussions/356) <br>
+[v1.2.0](https://github.com/boostcampwm2025/web08-JAMstack/discussions/354) <br>
 [v1.1.0](https://github.com/boostcampwm2025/web08-JAMstack/discussions/347) <br>
 [v1.0.0](https://github.com/boostcampwm2025/web08-JAMstack/discussions/253) <br>
 [v0.4.0](https://github.com/boostcampwm2025/web08-JAMstack/discussions/182) <br>
