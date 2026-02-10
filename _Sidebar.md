@@ -28,6 +28,7 @@
 [Code Execution Events](https://github.com/boostcampwm2025/web08-JAMstack/discussions/295) <br>
 [File & Document Events](https://github.com/boostcampwm2025/web08-JAMstack/discussions/296) <br>
 [상수 중앙화 이후의 작업 가이드](https://github.com/boostcampwm2025/web08-JAMstack/discussions/202) <br>
+[Y.Doc 구조 정리](https://github.com/boostcampwm2025/web08-JAMstack/discussions/318) <br>
 
 </div>
 </details>
@@ -133,6 +134,7 @@
 
 [헤더 버튼 재배치 제안](https://github.com/boostcampwm2025/web08-JAMstack/discussions/220) <br>
 [메인페이지 Layout Variations](https://github.com/boostcampwm2025/web08-JAMstack/discussions/78) <br>
+[CodeMirror 드래그 하이라이트](https://github.com/boostcampwm2025/web08-JAMstack/discussions/321) <br>
 
 </div>
 </details>
